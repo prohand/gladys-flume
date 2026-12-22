@@ -6,6 +6,10 @@ All notable changes to this integration are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.1.4] - 2026-12-22
+
+- Maintenance release, no functional change.
+
 ## [1.1.3] - 2026-11-16
 
 - Maintenance release, no functional change.
@@ -54,7 +58,8 @@ All notable changes to this integration are documented here. The format follows
 - Respect of the Flume request budget (about 120 per hour): configurable refresh, device
   list and alerts every 5 minutes, 10-minute pause on a 429.
 
-[Unreleased]: https://github.com/prohand/gladys-flume/compare/v1.1.3...HEAD
+[Unreleased]: https://github.com/prohand/gladys-flume/compare/v1.1.4...HEAD
+[1.1.4]: https://github.com/prohand/gladys-flume/compare/v1.1.3...v1.1.4
 [1.1.3]: https://github.com/prohand/gladys-flume/compare/v1.1.2...v1.1.3
 [1.1.2]: https://github.com/prohand/gladys-flume/compare/v1.1.1...v1.1.2
 [1.1.1]: https://github.com/prohand/gladys-flume/compare/v1.1.0...v1.1.1
