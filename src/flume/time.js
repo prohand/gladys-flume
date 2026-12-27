@@ -8,6 +8,8 @@
 // the location's own time zone, read from the device list.
 // -----------------------------------------------------------------------------
 
+import { dateFormatter } from '../dateFormatter.js';
+
 // The volumes are asked in litres: the unit Gladys has for water. Gladys has
 // no gallon unit, so a US home reads litres too.
 export const FLUME_UNITS = 'LITERS';
@@ -47,7 +49,7 @@ export function safeTimeZone(timeZone) {
  *   weekday: 0 for Monday … 6 for Sunday
  */
 export function wallClock(date, timeZone) {
-  const parts = new Intl.DateTimeFormat('en-US', {
+  const parts = dateFormatter('en-US', {
     timeZone: safeTimeZone(timeZone),
     hourCycle: 'h23',
     year: 'numeric',
