@@ -6,6 +6,8 @@ All notable changes to this integration are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.1.5] - 2026-12-27
+
 ### Fixed
 
 - Memory growth: the date formatters are now reused instead of being created again for every date, which could fill the memory of the container over time.
@@ -62,7 +64,8 @@ All notable changes to this integration are documented here. The format follows
 - Respect of the Flume request budget (about 120 per hour): configurable refresh, device
   list and alerts every 5 minutes, 10-minute pause on a 429.
 
-[Unreleased]: https://github.com/prohand/gladys-flume/compare/v1.1.4...HEAD
+[Unreleased]: https://github.com/prohand/gladys-flume/compare/v1.1.5...HEAD
+[1.1.5]: https://github.com/prohand/gladys-flume/compare/v1.1.4...v1.1.5
 [1.1.4]: https://github.com/prohand/gladys-flume/compare/v1.1.3...v1.1.4
 [1.1.3]: https://github.com/prohand/gladys-flume/compare/v1.1.2...v1.1.3
 [1.1.2]: https://github.com/prohand/gladys-flume/compare/v1.1.1...v1.1.2
