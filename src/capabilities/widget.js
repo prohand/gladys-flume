@@ -17,6 +17,7 @@ import {
 import { sensorIds, FEATURES } from '../devices/sensor.js';
 import { FlumeMonitor, LINK_STATES, errorMessage } from '../flume/monitor.js';
 import { localize, pick } from '../i18n.js';
+import { dateFormatter } from '../dateFormatter.js';
 
 const logger = createLogger({ name: 'widget' });
 
@@ -100,7 +101,7 @@ const truncate = (value, max) => (value.length > max ? `${value.slice(0, max - 1
 // zone (the one the Flume app shows).
 function formatTime(date, language, timeZone) {
   try {
-    return new Intl.DateTimeFormat(language, { timeStyle: 'short', timeZone }).format(date);
+    return dateFormatter(language, { timeStyle: 'short', timeZone }).format(date);
   } catch {
     return date.toISOString().slice(11, 16);
   }
